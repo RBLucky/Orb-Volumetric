@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Interactive Customizer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- This canvas is where the 3D model will be rendered -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- This is the hero content that sits on top -->
+<main class="hero-section">
+    <div class="hero-content">
+        <h1>3D Orb</h1>
+        <p>
+            3D Orb
+        </p>
+    </div>
+</main>
+
+<!-- Libraries: Three.js, GLTFLoader, GSAP, and our new GUI -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lil-gui@0.17"></script> <!-- ADD THIS LINE -->
+
+<!-- Our custom script -->
+<script src="scripts.js"></script>
+
+</body>
+</html>
